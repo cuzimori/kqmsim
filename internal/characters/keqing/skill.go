@@ -66,7 +66,7 @@ func (c *char) skillFirst() action.Info {
 		if !ok {
 			return
 		}
-		if c.hasAccord{
+		if c.hasAccord {
 			t.AddStatus(thunderbrandKey, 600, true)
 			c.Core.Log.NewEvent("keqing thunderbrand on target", glog.LogCharacterEvent, c.Index()).
 				Write("char", c.Index())
